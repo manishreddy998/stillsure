@@ -78,12 +78,12 @@ def build_tape(
     pool = list(filler)
     rng.shuffle(pool)
     tape = Tape(seed, sessions, plans)
-    cursor = 0
+    pos = 0
     for s in range(1, sessions + 1):
         turns = []
         for _ in range(filler_per_session):
-            turns.append(Turn(pool[cursor % len(pool)]))
-            cursor += 1
+            turns.append(Turn(pool[pos % len(pool)]))
+            pos += 1
         for p in plans:
             if p.stated == s:
                 turns.append(Turn(p.fact.versions[0].text, p.fact.id, 0))
