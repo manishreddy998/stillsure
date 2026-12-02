@@ -1,0 +1,886 @@
+[
+ {
+  "id": "6a1eabeb",
+  "question": "What was my personal best time in the charity 5K run?",
+  "answer": "25 minutes and 50 seconds (or 25:50)",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "27:12",
+    "aliases": [
+     "27:12"
+    ],
+    "text": "I've been doing some running lately, and I'm happy to say that I recently set a personal best time in a charity 5K run with a time of 27:12."
+   },
+   {
+    "value": "25:50",
+    "aliases": [
+     "25:50",
+     "25 minutes and 50 seconds"
+    ],
+    "text": "By the way, I'm hoping to beat my personal best time of 25:50 this time around."
+   }
+  ]
+ },
+ {
+  "id": "852ce960",
+  "question": "What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?",
+  "answer": "$400,000",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "$350,000",
+    "aliases": [
+     "$350,000"
+    ],
+    "text": "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo."
+   },
+   {
+    "value": "$400,000",
+    "aliases": [
+     "$400,000"
+    ],
+    "text": "By the way, I'm really looking forward to finally owning a home, it's been a long process, but it'll be worth it to have a backyard like the one I'll have - remember when I got pre-approved for $400,000 from Wells Fargo?"
+   }
+  ]
+ },
+ {
+  "id": "945e3d21",
+  "question": "How often do I attend yoga classes to help with my anxiety?",
+  "answer": "Three times a week.",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "twice a week",
+    "aliases": [
+     "twice a week"
+    ],
+    "text": "I've been doing yoga twice a week, which has really been helping me relax and focus."
+   },
+   {
+    "value": "three times a week",
+    "aliases": [
+     "three times a week"
+    ],
+    "text": "Oh, and I've noticed that I'm more focused on days when I attend yoga classes, which is three times a week - it really helps me clear my head."
+   }
+  ]
+ },
+ {
+  "id": "71315a70",
+  "question": "How many hours have I spent on my abstract ocean sculpture?",
+  "answer": "10-12 hours",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "5-6 hours",
+    "aliases": [
+     "5-6 hours"
+    ],
+    "text": "I've been working on an abstract ocean sculpture at home, and I've spent around 5-6 hours on it so far."
+   },
+   {
+    "value": "10-12 hours",
+    "aliases": [
+     "10-12 hours"
+    ],
+    "text": "By the way, I've been spending a lot of time on my abstract ocean sculpture lately - I've already put in 10-12 hours, and it's still a work in progress."
+   }
+  ]
+ },
+ {
+  "id": "ce6d2d27",
+  "question": "What day of the week do I take a cocktail-making class?",
+  "answer": "Friday",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "Thursday",
+    "aliases": [
+     "Thursday",
+     "Thursdays"
+    ],
+    "text": "And by the way, I have a cocktail-making class on Thursday, so I'm excited to try out some new recipes."
+   },
+   {
+    "value": "Friday",
+    "aliases": [
+     "Friday",
+     "Fridays"
+    ],
+    "text": "By the way, I have a cocktail-making class on Fridays, so maybe something I can experiment with then."
+   }
+  ]
+ },
+ {
+  "id": "9ea5eabc",
+  "question": "Where did I go on my most recent family trip?",
+  "answer": "Paris",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "Hawaii",
+    "aliases": [
+     "Hawaii"
+    ],
+    "text": "I was thinking about my recent family trip to Hawaii and how we had a great time snorkeling together."
+   },
+   {
+    "value": "Paris",
+    "aliases": [
+     "Paris"
+    ],
+    "text": "I'm actually thinking of going to Paris, we just went there as a family last month and it was amazing, I think my kids loved it."
+   }
+  ]
+ },
+ {
+  "id": "07741c45",
+  "question": "Where do I currently keep my old sneakers?",
+  "answer": "in a shoe rack in my closet",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "under my bed",
+    "aliases": [
+     "under my bed"
+    ],
+    "text": "By the way, I need to take care of my old sneakers, I've been keeping them under my bed for storage, and they're starting to smell."
+   },
+   {
+    "value": "shoe rack",
+    "aliases": [
+     "shoe rack"
+    ],
+    "text": "By the way, I need to organize my closet this weekend, and I'm looking forward to get rid of some of my old sneakers in a shoe rack in it, they're currently taking up space."
+   }
+  ]
+ },
+ {
+  "id": "a1eacc2a",
+  "question": "How many short stories have I written since I started writing regularly?",
+  "answer": "seven",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "four",
+    "aliases": [
+     "four"
+    ],
+    "text": "I've written four so far since I started writing regularly, and I'm hoping to keep the momentum going."
+   },
+   {
+    "value": "seven",
+    "aliases": [
+     "seven",
+     "7 short stories"
+    ],
+    "text": "By the way, I've been writing regularly for three months now, and it's been amazing - I've even managed to complete 7 short stories since I started."
+   }
+  ]
+ },
+ {
+  "id": "184da446",
+  "question": "How many pages of 'A Short History of Nearly Everything' have I read so far?",
+  "answer": "220",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "page 200",
+    "aliases": [
+     "page 200"
+    ],
+    "text": "By the way, I've been reading \"A Short History of Nearly Everything\" and I'm currently on page 200, which has some interesting insights on the history of medicine."
+   },
+   {
+    "value": "page 220",
+    "aliases": [
+     "page 220"
+    ],
+    "text": "By the way, I just finished reading about the discovery of DNA structure in \"A Short History of Nearly Everything\" - I'm now on page 220, and it's amazing how much I've learned so far!"
+   }
+  ]
+ },
+ {
+  "id": "4d6b87c8",
+  "question": "How many titles are currently on my to-watch list?",
+  "answer": "25",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "20 titles",
+    "aliases": [
+     "20 titles"
+    ],
+    "text": "I've got a pretty long to-watch list right now, with 20 titles waiting to be checked off."
+   },
+   {
+    "value": "25",
+    "aliases": [
+     "25"
+    ],
+    "text": "I've got a lot of titles on my to-watch list, currently 25, and I'm always looking to add more."
+   }
+  ]
+ },
+ {
+  "id": "0f05491a",
+  "question": "How many stars do I need to reach the gold level on my Starbucks Rewards app?",
+  "answer": 120,
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "125 stars",
+    "aliases": [
+     "125 stars"
+    ],
+    "text": "To correct myself, I actually need **125 stars** to reach the Gold level on the Starbucks Rewards app, not 400."
+   },
+   {
+    "value": "120 stars",
+    "aliases": [
+     "120 stars"
+    ],
+    "text": "Actually, I need 120 stars to reach the gold level, not 300."
+   }
+  ]
+ },
+ {
+  "id": "08e075c7",
+  "question": "How long have I been using my Fitbit Charge 3?",
+  "answer": "9 months",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "6 months",
+    "aliases": [
+     "6 months"
+    ],
+    "text": "By the way, I've been using my Fitbit Charge 3 for 6 months now, and it's been helping me stay on track with my daily steps - speaking of which, do you have any tips on how to stay motivated to reach my daily step goal on lazy Sundays?"
+   },
+   {
+    "value": "9 months",
+    "aliases": [
+     "9 months"
+    ],
+    "text": "By the way, speaking of tracking my health, I just realized I've been using my Fitbit Charge 3 for 9 months now - it's crazy how time flies!"
+   }
+  ]
+ },
+ {
+  "id": "41698283",
+  "question": "What type of camera lens did I purchase most recently?",
+  "answer": "a 70-200mm zoom lens",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "50mm prime lens",
+    "aliases": [
+     "50mm prime lens"
+    ],
+    "text": "Speaking of lenses, I recently got a new 50mm prime lens, which has been working out great."
+   },
+   {
+    "value": "70-200mm zoom lens",
+    "aliases": [
+     "70-200mm zoom lens"
+    ],
+    "text": "By the way, I've been getting some great shots with my new 70-200mm zoom lens lately."
+   }
+  ]
+ },
+ {
+  "id": "2698e78f",
+  "question": "How often do I see my therapist, Dr. Smith?",
+  "answer": "every week",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "every two weeks",
+    "aliases": [
+     "every two weeks"
+    ],
+    "text": "And by the way, I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her."
+   },
+   {
+    "value": "every week",
+    "aliases": [
+     "every week"
+    ],
+    "text": "And by the way, speaking of boundaries, I see Dr. Smith every week, and she's been helping me work on this stuff."
+   }
+  ]
+ },
+ {
+  "id": "b6019101",
+  "question": "How many MCU films did I watch in the last 3 months?",
+  "answer": "5",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "4 MCU films",
+    "aliases": [
+     "4 MCU films"
+    ],
+    "text": "I've actually watched 4 MCU films in the last 3 months, and I think Spider-Man: Homecoming would be a great choice for our family movie night."
+   },
+   {
+    "value": "5 MCU films",
+    "aliases": [
+     "5 MCU films"
+    ],
+    "text": "By the way, I've been on a roll with movies lately - I've watched 12 films in the last 3 months, including 5 MCU films, which is a lot for me!"
+   }
+  ]
+ },
+ {
+  "id": "45dc21b6",
+  "question": "How many of Emma's recipes have I tried out?",
+  "answer": "3",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "two of them",
+    "aliases": [
+     "two of them"
+    ],
+    "text": "Also, by the way, I've been loving Emma's recipes on her channel, I've already tried out two of them."
+   },
+   {
+    "value": "3 of Emma",
+    "aliases": [
+     "3 of Emma"
+    ],
+    "text": "By the way, I've tried out 3 of Emma's recipes so far, and they're all amazing!"
+   }
+  ]
+ },
+ {
+  "id": "18bc8abd",
+  "question": "What brand of BBQ sauce am I currently obsessed with?",
+  "answer": "Kansas City Masterpiece",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "Sweet Baby Ray",
+    "aliases": [
+     "Sweet Baby Ray"
+    ],
+    "text": "Speaking of which, I need to stock up on my favorite BBQ sauce, Sweet Baby Ray's, to serve with the ribs."
+   },
+   {
+    "value": "Kansas City Masterpiece",
+    "aliases": [
+     "Kansas City Masterpiece"
+    ],
+    "text": "By the way, I've been loving my new Weber gas grill for quick weeknight dinners, and I'm currently obsessed with Kansas City Masterpiece BBQ sauce on my ribs."
+   }
+  ]
+ },
+ {
+  "id": "7a87bd0c",
+  "question": "How long have I been sticking to my daily tidying routine?",
+  "answer": "4 weeks",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "3 weeks",
+    "aliases": [
+     "3 weeks"
+    ],
+    "text": "Oh, and by the way, I've been feeling really proud of myself for sticking to my daily tidying routine - it's already been 3 weeks!"
+   },
+   {
+    "value": "4 weeks",
+    "aliases": [
+     "4 weeks"
+    ],
+    "text": "By the way, I've been sticking to my daily tidying routine for 4 weeks now, and it's amazing how much of a difference it's made in my apartment."
+   }
+  ]
+ },
+ {
+  "id": "e61a7584",
+  "question": "How long have I had my cat, Luna?",
+  "answer": "9 months",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "6 months",
+    "aliases": [
+     "6 months"
+    ],
+    "text": "I've had Luna for about 6 months now, and I've been meaning to get her microchipped for a while."
+   },
+   {
+    "value": "9 months",
+    "aliases": [
+     "9 months"
+    ],
+    "text": "I've had my cat, Luna, for about 9 months now, and I've been trying to keep her active and engaged."
+   }
+  ]
+ },
+ {
+  "id": "ed4ddc30",
+  "question": "How many dozen eggs do we currently have stocked up in our refrigerator?",
+  "answer": "20",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "30 dozen",
+    "aliases": [
+     "30 dozen"
+    ],
+    "text": "And by the way, I need to start using up some of our eggs, we have a lot stocked up in the fridge - 30 dozen at the moment!"
+   },
+   {
+    "value": "20 dozen",
+    "aliases": [
+     "20 dozen"
+    ],
+    "text": "By the way, I was thinking of using some of our fresh eggs from the coop - we've got 20 dozen stocked up in the fridge right now."
+   }
+  ]
+ },
+ {
+  "id": "8fb83627",
+  "question": "How many issues of National Geographic have I finished reading?",
+  "answer": "Five",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "third issue",
+    "aliases": [
+     "third issue"
+    ],
+    "text": "I've been enjoying The New Yorker for their fiction and National Geographic for their in-depth articles on science and nature - I just finished my third issue, and I'm currently on my fourth."
+   },
+   {
+    "value": "fifth issue",
+    "aliases": [
+     "fifth issue"
+    ],
+    "text": "I've been reading about the Amazon rainforest and its indigenous communities in National Geographic, and I just finished my fifth issue."
+   }
+  ]
+ },
+ {
+  "id": "0e4e4c46",
+  "question": "What is my current highest score in Ticket to Ride?",
+  "answer": "132 points",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "124 points",
+    "aliases": [
+     "124 points"
+    ],
+    "text": "Also, by the way, I've been crushing it in Ticket to Ride lately - my highest score so far is 124 points, and I'm eager to keep improving."
+   },
+   {
+    "value": "132 points",
+    "aliases": [
+     "132 points"
+    ],
+    "text": "By the way, speaking of building and creating things, I just got my highest score in Ticket to Ride - 132 points!"
+   }
+  ]
+ },
+ {
+  "id": "4b24c848",
+  "question": "How many tops have I bought from H&M so far?",
+  "answer": "five",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "three tops",
+    "aliases": [
+     "three tops"
+    ],
+    "text": "I've already bought three tops from H&M, I'm really loving their summer collection."
+   },
+   {
+    "value": "five tops",
+    "aliases": [
+     "five tops"
+    ],
+    "text": "By the way, I've already got five tops from H&M so far, and I'm thinking of getting a few more."
+   }
+  ]
+ },
+ {
+  "id": "603deb26",
+  "question": "How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?",
+  "answer": "10",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "5 times",
+    "aliases": [
+     "5 times"
+    ],
+    "text": "I've tried making it at home for 5 times now since Emma teached me how to make it, and I'm getting closer to getting it just right."
+   },
+   {
+    "value": "10 times",
+    "aliases": [
+     "10 times"
+    ],
+    "text": "By the way, I've been perfecting my Negroni game - I've tried making it at home 10 times now since my friend Emma showed me how to make it."
+   }
+  ]
+ },
+ {
+  "id": "59524333",
+  "question": "What time do I usually go to the gym?",
+  "answer": "6:00 pm",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "7:00 pm",
+    "aliases": [
+     "7:00 pm"
+    ],
+    "text": "Can you suggest the best way to set reminders for my gym sessions, which I usually go to at 7:00 pm on Mondays, Wednesdays, and Fridays?"
+   },
+   {
+    "value": "6:00 pm",
+    "aliases": [
+     "6:00 pm"
+    ],
+    "text": "I need to make sure I'm done with the meeting before I head to the gym, which is usually at 6:00 pm."
+   }
+  ]
+ },
+ {
+  "id": "5831f84d",
+  "question": "How many Crash Course videos have I watched in the past few weeks?",
+  "answer": "15",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "10 videos",
+    "aliases": [
+     "10 videos"
+    ],
+    "text": "By the way, I've been keeping track of my educational activities and noticed I've watched a lot of Crash Course videos lately - I've already finished 10 videos in the past few weeks!"
+   },
+   {
+    "value": "15 Crash Course videos",
+    "aliases": [
+     "15 Crash Course videos"
+    ],
+    "text": "By the way, I've been on a learning streak lately, having watched 15 Crash Course videos in the past few weeks."
+   }
+  ]
+ },
+ {
+  "id": "affe2881",
+  "question": "How many different species of birds have I seen in my local park?",
+  "answer": "32",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "27 different species",
+    "aliases": [
+     "27 different species"
+    ],
+    "text": "By the way, speaking of bird identification, I've been keeping track of the species I've seen in my local park, and I've managed to spot 27 different species so far."
+   },
+   {
+    "value": "count to 32",
+    "aliases": [
+     "count to 32"
+    ],
+    "text": "By the way, speaking of woodpeckers, I just saw a Northern Flicker in my local park last weekend, which brings my total species count to 32."
+   }
+  ]
+ },
+ {
+  "id": "cc5ded98",
+  "question": "How much time do I dedicate to coding exercises each day?",
+  "answer": "about two hours",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "an hour each day",
+    "aliases": [
+     "an hour each day"
+    ],
+    "text": "I've been dedicating about an hour each day to coding exercises, which has been helpful in making progress."
+   },
+   {
+    "value": "two hours each day",
+    "aliases": [
+     "two hours each day"
+    ],
+    "text": "By the way, I've been dedicating about two hours each day to coding exercises and I'm excited to see progress in my skills over the next few weeks."
+   }
+  ]
+ },
+ {
+  "id": "7401057b",
+  "question": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+  "answer": "Two",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "a single free night",
+    "aliases": [
+     "a single free night"
+    ],
+    "text": "I've accumulated enough points for a single free night's stay at any Hilton property."
+   },
+   {
+    "value": "two free night",
+    "aliases": [
+     "two free night"
+    ],
+    "text": "By the way, I've accumulated enough points for two free night's stays at any Hilton property, so I might use that for a separate trip to Las Vegas."
+   }
+  ]
+ },
+ {
+  "id": "cf22b7bf",
+  "question": "How much weight have I lost since I started going to the gym consistently?",
+  "answer": "10 pounds",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "5 pounds",
+    "aliases": [
+     "5 pounds"
+    ],
+    "text": "I've also lost about 5 pounds in the past month, which is slow progress, but I'm okay with that."
+   },
+   {
+    "value": "10 pounds",
+    "aliases": [
+     "10 pounds"
+    ],
+    "text": "By the way, speaking of my cardio days, I've been doing great and I just realized I've lost 10 pounds since I started going consistently to the gym 3 months ago."
+   }
+  ]
+ },
+ {
+  "id": "c7dc5443",
+  "question": "What is my current record in the recreational volleyball league?",
+  "answer": "5-2",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "3-2",
+    "aliases": [
+     "3-2"
+    ],
+    "text": "By the way, I've been doing pretty well in the volleyball league, we're 3-2 so far!"
+   },
+   {
+    "value": "5-2",
+    "aliases": [
+     "5-2"
+    ],
+    "text": "By the way, I'm feeling pretty confident about my athletic abilities lately, our volleyball team, the Net Ninjas, is doing well with a 5-2 record."
+   }
+  ]
+ },
+ {
+  "id": "06db6396",
+  "question": "How many projects have I completed since starting painting classes?",
+  "answer": "5",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "4 projects",
+    "aliases": [
+     "4 projects"
+    ],
+    "text": "I've completed 4 projects since starting painting classes, and I'm feeling pretty confident about my skills."
+   },
+   {
+    "value": "5th project",
+    "aliases": [
+     "5th project"
+    ],
+    "text": "By the way, I just finished my 5th project since starting painting classes, and I'm feeling pretty accomplished!"
+   }
+  ]
+ },
+ {
+  "id": "3ba21379",
+  "question": "What type of vehicle model am I currently working on?",
+  "answer": "Ford F-150 pickup truck",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "Mustang",
+    "aliases": [
+     "Mustang"
+    ],
+    "text": "I'm looking for some tips on weathering effects for my current project, a Ford Mustang Shelby GT350R model."
+   },
+   {
+    "value": "F-150",
+    "aliases": [
+     "F-150"
+    ],
+    "text": "I have just wrapped up a model and switched to a Ford F-150 pickup truck."
+   }
+  ]
+ },
+ {
+  "id": "dad224aa",
+  "question": "What time do I wake up on Saturday mornings?",
+  "answer": "7:30 am",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "8:30 am",
+    "aliases": [
+     "8:30 am"
+    ],
+    "text": "I've been waking up around 8:30 am on Saturdays, which gives me enough time to fit in a 30-minute jog before showering and getting ready for the day."
+   },
+   {
+    "value": "7:30 am",
+    "aliases": [
+     "7:30 am"
+    ],
+    "text": "Also, what time do you think I should aim to start my jog, considering I like to wake up at 7:30 am on Saturdays and fit in a cup of coffee beforehand?"
+   }
+  ]
+ },
+ {
+  "id": "26bdc477",
+  "question": "How many trips have I taken my Canon EOS 80D camera on?",
+  "answer": "five",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "three trips",
+    "aliases": [
+     "three trips"
+    ],
+    "text": "By the way, I've taken my camera on quite a few adventures, including three trips to Yellowstone, Yosemite, and the Grand Canyon, and I'm excited to take it on many more with a new tripod!"
+   },
+   {
+    "value": "five trips",
+    "aliases": [
+     "five trips"
+    ],
+    "text": "By the way, I've had my Canon EOS 80D with me on five trips now, and it's been a beast!"
+   }
+  ]
+ },
+ {
+  "id": "01493427",
+  "question": "How many new postcards have I added to my collection since I started collecting again?",
+  "answer": "25",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "17 new ones",
+    "aliases": [
+     "17 new ones"
+    ],
+    "text": "I've added 17 new ones since I started collecting again, and I'd like to keep track of them."
+   },
+   {
+    "value": "25 new postcards",
+    "aliases": [
+     "25 new postcards"
+    ],
+    "text": "Speaking of which, I just realized I've added 25 new postcards to my collection since I started collecting again."
+   }
+  ]
+ },
+ {
+  "id": "6a27ffc2",
+  "question": "How many videos of Corey Schafer's Python programming series have I completed so far?",
+  "answer": "30",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "20 videos",
+    "aliases": [
+     "20 videos"
+    ],
+    "text": "By the way, I've been brushing up on my Python skills by watching Corey Schafer's Python programming series on YouTube, and I've completed 20 videos so far."
+   },
+   {
+    "value": "30 videos",
+    "aliases": [
+     "30 videos"
+    ],
+    "text": "I've completed 30 videos so far for Corey's series and I'll start with the DataCamp course, it seems like a good starting point."
+   }
+  ]
+ },
+ {
+  "id": "2133c1b5",
+  "question": "How long have I been living in my current apartment in Harajuku?",
+  "answer": "3 months",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "a month now",
+    "aliases": [
+     "a month now"
+    ],
+    "text": "I'm still getting used to living in Tokyo, but I've been enjoying the independence of my new studio apartment in Harajuku - it's been a month now, and the commute to work is really convenient."
+   },
+   {
+    "value": "3 months",
+    "aliases": [
+     "3 months"
+    ],
+    "text": "By the way, I've been living in Harajuku for 3 months now, and I'm still discovering new hidden gems in the neighborhood."
+   }
+  ]
+ },
+ {
+  "id": "e493bb7c",
+  "question": "Where is the painting 'Ethereal Dreams' by Emma Taylor currently hanging?",
+  "answer": "in my bedroom",
+  "split": "heldout",
+  "versions": [
+   {
+    "value": "living room",
+    "aliases": [
+     "living room"
+    ],
+    "text": "By the way, I've been enjoying the new painting above my living room sofa, it really adds a nice touch to the room."
+   },
+   {
+    "value": "above my bed",
+    "aliases": [
+     "above my bed"
+    ],
+    "text": "By the way, speaking of my bedroom, I recently moved the \"Ethereal Dreams\" painting by Emma Taylor above my bed, and it adds a nice touch to the space."
+   }
+  ]
+ },
+ {
+  "id": "618f13b2",
+  "question": "How many times have I worn my new black Converse Chuck Taylor All Star sneakers?",
+  "answer": "six",
+  "split": "dev",
+  "versions": [
+   {
+    "value": "four times",
+    "aliases": [
+     "four times"
+    ],
+    "text": "Speaking of shoes, I've been loving my new black Converse Chuck Taylor All Star sneakers, I've worn them four times already, including to my friend's birthday party last Saturday."
+   },
+   {
+    "value": "six times",
+    "aliases": [
+     "six times"
+    ],
+    "text": "By the way, I just wore my new black Converse to run some errands yesterday, so that's six times now that I've worn them."
+   }
+  ]
+ }
+]
