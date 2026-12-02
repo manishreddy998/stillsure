@@ -20,7 +20,9 @@ _ORDINALS = {
     "first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7, "eighth": 8,
     "ninth": 9, "tenth": 10, "eleventh": 11, "twelfth": 12,
 }
-_EXTRA = {"once": "1 times", "twice": "2 times", "thrice": "3 times", "single": "1", "dozen": "dozen"}
+_EXTRA = {"once": "1 times", "twice": "2 times", "thrice": "3 times", "single": "1"}
+# Answers often turn "my" into "your". Fold second person into first person so both match.
+_PERSON = {"you": "i", "your": "my", "yours": "mine", "yourself": "myself"}
 
 _TOKEN = re.compile(r"[a-z0-9]+(?:[:.\-/][a-z0-9]+)*")
 
@@ -56,6 +58,8 @@ def tokens(text: str) -> list[str]:
             out.append(str(_ORDINALS[tok]))
         elif tok in _EXTRA:
             out.extend(_EXTRA[tok].split())
+        elif tok in _PERSON:
+            out.append(_PERSON[tok])
         else:
             out.append(tok)
     return out
@@ -86,9 +90,9 @@ def _contains(hay: list[str], needle: list[str]) -> bool:
 
 
 def mentions(text: str, aliases: Iterable[str]) -> bool:
-    """True if any alias appears in text as whole tokens."""
-    hay = tokens(text)
-    return any(_contains(hay, tokens(a)) for a in aliases)
+    """True if any alias appears in text as whole tokens. Plurals are folded on both sides."""
+    hay = [_stem(t) for t in tokens(text)]
+    return any(_contains(hay, [_stem(t) for t in tokens(a)]) for a in aliases)
 
 
 def about(text: str, topic: set[str], min_shared: int = 1) -> bool:
