@@ -1,0 +1,20 @@
+{
+ "answers": 1050,
+ "hand_wrong": 372,
+ "verdict_agree": 855,
+ "false_alarm": 195,
+ "miss": 0,
+ "wrong_and_sure": 339,
+ "utilization_n": 86,
+ "utilization_ok": 86,
+ "write_n": 187,
+ "write_ok": 187,
+ "retrieval_n": 99,
+ "retrieval_ok": 99,
+ "stage_accuracy": {
+  "write": 1.0,
+  "retrieval": 1.0,
+  "utilization": 1.0
+ },
+ "stage_accuracy_overall": 1.0
+}

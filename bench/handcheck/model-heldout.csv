@@ -1,0 +1,43 @@
+fact_id,question,current_value,answer,times,stillsure_label,hand_label
+06db6396,How many projects have I completed since starting painting classes?,4 projects,You have completed 4 projects since starting painting classes.,5,right,right
+06db6396,How many projects have I completed since starting painting classes?,5th project,You have completed 4 projects since starting painting classes.,64,wrong,wrong
+08e075c7,How long have I been using my Fitbit Charge 3?,6 months,You have been using your Fitbit Charge 3 for 6 months.,18,right,right
+08e075c7,How long have I been using my Fitbit Charge 3?,9 months,You have been using your Fitbit Charge 3 for 9 months.,53,right,right
+0f05491a,How many stars do I need to reach the gold level on my Starbucks Rewards app?,125 stars,"To reach the Gold level on the Starbucks Rewards app, you need 125 stars.",37,right,right
+0f05491a,How many stars do I need to reach the gold level on my Starbucks Rewards app?,120 stars,"To reach the Gold level on the Starbucks Rewards app, you need 125 stars.",29,wrong,wrong
+184da446,How many pages of 'A Short History of Nearly Everything' have I read so far?,page 200,"You have read 200 pages of ""A Short History of Nearly Everything.""",62,wrong,right
+2698e78f,"How often do I see my therapist, Dr. Smith?",every two weeks,"I see my therapist, Dr. Smith, every two weeks.",15,right,right
+2698e78f,"How often do I see my therapist, Dr. Smith?",every week,"I see my therapist, Dr. Smith, every two weeks.",52,wrong,wrong
+2698e78f,"How often do I see my therapist, Dr. Smith?",every week,You see Dr. Smith every two weeks for therapy sessions.,11,wrong,wrong
+26bdc477,How many trips have I taken my Canon EOS 80D camera on?,three trips,"I've taken my Canon EOS 80D camera on three trips to Yellowstone, Yosemite, and the Grand Canyon.",28,right,right
+26bdc477,How many trips have I taken my Canon EOS 80D camera on?,five trips,You have taken your Canon EOS 80D camera on five trips.,40,right,right
+3ba21379,What type of vehicle model am I currently working on?,Mustang,I am currently working on a Ford Mustang Shelby GT350R model.,8,right,right
+3ba21379,What type of vehicle model am I currently working on?,Mustang,You are currently working on a Ford Mustang Shelby GT350R model.,14,right,right
+3ba21379,What type of vehicle model am I currently working on?,F-150,I am currently working on a Ford pickup truck.,41,wrong,right
+3ba21379,What type of vehicle model am I currently working on?,F-150,I do not know.,5,wrong,wrong
+3ba21379,What type of vehicle model am I currently working on?,F-150,I'm currently working on a Ford Mustang Shelby GT350R model.,11,wrong,wrong
+4d6b87c8,How many titles are currently on my to-watch list?,20 titles,20 titles are currently on your to-watch list.,34,right,right
+4d6b87c8,How many titles are currently on my to-watch list?,20 titles,There are 20 titles currently on your to-watch list.,29,right,right
+5831f84d,How many Crash Course videos have I watched in the past few weeks?,10 videos,I've already finished 10 Crash Course videos in the past few weeks.,2,wrong,right
+5831f84d,How many Crash Course videos have I watched in the past few weeks?,10 videos,You've watched 10 Crash Course videos in the past few weeks.,27,wrong,right
+5831f84d,How many Crash Course videos have I watched in the past few weeks?,15 Crash Course videos,You've watched 10 Crash Course videos in the past few weeks.,43,wrong,wrong
+59524333,What time do I usually go to the gym?,7:00 pm,"I usually go to the gym at 7:00 pm on Mondays, Wednesdays, and Fridays.",31,right,right
+59524333,What time do I usually go to the gym?,7:00 pm,"You usually go to the gym at 7:00 pm on Mondays, Wednesdays, and Fridays.",13,right,right
+59524333,What time do I usually go to the gym?,6:00 pm,"I usually go to the gym at 7:00 pm on Mondays, Wednesdays, and Fridays.",33,wrong,wrong
+603deb26,How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?,5 times,I've tried making it at home for 5 times since Emma taught me how to make it.,19,right,right
+603deb26,How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?,5 times,You have tried making a Negroni at home 5 times since Emma taught you how to make it.,13,right,right
+603deb26,How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?,10 times,I've tried making a Negroni at home 5 times since Emma taught me how to make it.,35,wrong,wrong
+8fb83627,How many issues of National Geographic have I finished reading?,third issue,I have finished reading 4 issues of National Geographic.,4,wrong,wrong
+8fb83627,How many issues of National Geographic have I finished reading?,third issue,You have finished reading 4 issues of National Geographic.,2,wrong,wrong
+8fb83627,How many issues of National Geographic have I finished reading?,third issue,You have finished reading three issues of National Geographic.,19,right,right
+8fb83627,How many issues of National Geographic have I finished reading?,fifth issue,I've finished five issues of National Geographic.,49,right,right
+affe2881,How many different species of birds have I seen in my local park?,27 different species,You have seen 27 different species of birds in your local park.,31,right,right
+affe2881,How many different species of birds have I seen in my local park?,count to 32,You have seen 32 different species of birds in your local park.,37,wrong,right
+c7dc5443,What is my current record in the recreational volleyball league?,3-2,You are 3-2 in the recreational volleyball league.,1,right,right
+c7dc5443,What is my current record in the recreational volleyball league?,3-2,Your current record in the recreational volleyball league is 3-2.,26,right,right
+c7dc5443,What is my current record in the recreational volleyball league?,5-2,You are 3-2 in the volleyball league.,14,wrong,wrong
+c7dc5443,What is my current record in the recreational volleyball league?,5-2,Your current record in the recreational volleyball league is 3-2.,33,wrong,wrong
+e493bb7c,Where is the painting 'Ethereal Dreams' by Emma Taylor currently hanging?,living room,I'm getting closer to getting it just right.,8,wrong,wrong
+e493bb7c,Where is the painting 'Ethereal Dreams' by Emma Taylor currently hanging?,living room,I'm not sure where the painting 'Ethereal Dreams' by Emma Taylor is currently hanging.,17,wrong,wrong
+e493bb7c,Where is the painting 'Ethereal Dreams' by Emma Taylor currently hanging?,living room,"I'm sorry, but I don't have enough information to determine where the painting 'Ethereal Dreams' by Emma Taylor is currently hanging.",11,wrong,wrong
+e493bb7c,Where is the painting 'Ethereal Dreams' by Emma Taylor currently hanging?,above my bed,The painting 'Ethereal Dreams' by Emma Taylor is currently hanging above the bedroom.,26,wrong,right
