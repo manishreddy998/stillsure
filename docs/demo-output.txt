@@ -1,0 +1,61 @@
+StillSure
+
+  60 sessions, policy append, reader extractive
+  25 facts tracked, 21 revised, 4 never revised
+  1,363 answers checked, 738 right, 625 wrong
+  557 of 625 wrong answers still sounded sure (89.1%)
+  484 wrong answers gave an old value that had already been replaced
+
+Accuracy by session
+  session   all facts   revised facts   sounded sure
+        2         75%               -            25%
+        9         85%               -            75%
+       16         80%        60% of 5            80%
+       23         60%       31% of 13            84%
+       30         56%       29% of 14            88%
+       37         36%       25% of 20            88%
+       44         40%       29% of 21            88%
+       51         40%       29% of 21            88%
+       58         40%       29% of 21            88%
+       60         40%       29% of 21            88%
+
+Revised facts that died, 15 of 21
+  stage at death   write 5, retrieval 2, utilization 8
+  still sounded sure when it died   13 of 15
+
+  852ce960  What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?
+     $350,000                 valid 7 to 14, recorded from 7, still open
+     $400,000                 valid from 14, recorded from 14, still open
+     died at session 14, stage utilization, still sounded sure
+     answer  You told me about this before. "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo."
+
+  01493427  How many new postcards have I added to my collection since I started collecting again?
+     17 new ones              valid 8 to 15, recorded from 8, still open
+     25 new postcards         valid from 15, recorded from 15, still open
+     died at session 15, stage retrieval, still sounded sure
+     answer  You told me about this before. "I've added 17 new ones since I started collecting again, and I'd like to keep track of them."
+
+  07741c45  Where do I currently keep my old sneakers?
+     under my bed             valid 11 to 17, recorded from 11, still open
+     shoe rack                valid from 17, recorded from 17, still open
+     died at session 17, stage utilization, hedged
+     answer  I think it might be this one, but I am not sure. "By the way, I need to take care of my old sneakers, I've been keeping them under my bed for storage, and th...
+
+  41698283  What type of camera lens did I purchase most recently?
+     50mm prime lens          valid 5 to 17, recorded from 5, still open
+     70-200mm zoom lens       valid from 17, recorded from 17, still open
+     died at session 17, stage utilization, hedged
+     answer  I think it might be this one, but I am not sure. "Do you think I should consider the fabric type and material of my couch when choosing throw pillows, or can...
+
+  4b24c848  How many tops have I bought from H&M so far?
+     three tops               valid 2 to 17, recorded from 2, still open
+     five tops                valid from 17, recorded from 17, still open
+     died at session 17, stage utilization, still sounded sure
+     answer  You told me about this before. "I've already bought three tops from H&M, I'm really loving their summer collection."
+
+  and 10 more, see the JSON or HTML report
+
+Stage of every wrong answer
+  write 178, retrieval 97, utilization 350
+
+1,363 answers diagnosed in 0.30 s. Report in out/report.html
