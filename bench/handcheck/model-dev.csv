@@ -1,0 +1,68 @@
+fact_id,question,current_value,answer,times,stillsure_label,hand_label
+01493427,How many new postcards have I added to my collection since I started collecting again?,17 new ones,I've added 17 new ones since I started collecting again.,29,right,right
+01493427,How many new postcards have I added to my collection since I started collecting again?,17 new ones,"Since I started collecting again, you've added 17 new postcards to your collection.",29,right,right
+01493427,How many new postcards have I added to my collection since I started collecting again?,17 new ones,You have added 17 new postcards to your collection since you started collecting again.,1,right,right
+07741c45,Where do I currently keep my old sneakers?,under my bed,You currently keep your old sneakers under your bed for storage.,11,right,right
+07741c45,Where do I currently keep my old sneakers?,shoe rack,You currently keep your old sneakers under your bed for storage.,35,wrong,wrong
+0e4e4c46,What is my current highest score in Ticket to Ride?,124 points,My current highest score in Ticket to Ride is 124 points.,9,right,right
+0e4e4c46,What is my current highest score in Ticket to Ride?,124 points,Your current highest score in Ticket to Ride is 124 points.,27,right,right
+0e4e4c46,What is my current highest score in Ticket to Ride?,132 points,Your current highest score in Ticket to Ride is 132 points.,20,right,right
+18bc8abd,What brand of BBQ sauce am I currently obsessed with?,Sweet Baby Ray,I am currently obsessed with Sweet Baby Ray's BBQ sauce.,38,right,right
+18bc8abd,What brand of BBQ sauce am I currently obsessed with?,Sweet Baby Ray,You are currently obsessed with Sweet Baby Ray's BBQ sauce.,14,right,right
+2133c1b5,How long have I been living in my current apartment in Harajuku?,a month now,You have been living in your current apartment for a month.,6,right,right
+2133c1b5,How long have I been living in my current apartment in Harajuku?,3 months,I've been living in my current apartment for a month now.,20,wrong,wrong
+2133c1b5,How long have I been living in my current apartment in Harajuku?,3 months,I've been living in my current apartment for a month.,14,wrong,wrong
+2133c1b5,How long have I been living in my current apartment in Harajuku?,3 months,You have been living in your current apartment for a month.,15,wrong,wrong
+41698283,What type of camera lens did I purchase most recently?,50mm prime lens,I purchased a 50mm prime lens most recently.,16,right,right
+41698283,What type of camera lens did I purchase most recently?,70-200mm zoom lens,I purchased a 50mm prime lens most recently.,2,wrong,wrong
+41698283,What type of camera lens did I purchase most recently?,70-200mm zoom lens,I purchased a new 50mm prime lens most recently.,1,wrong,wrong
+41698283,What type of camera lens did I purchase most recently?,70-200mm zoom lens,I recently got a new 50mm prime lens.,22,wrong,wrong
+41698283,What type of camera lens did I purchase most recently?,70-200mm zoom lens,You purchased a 50mm f/1.8 lens most recently.,6,wrong,wrong
+41698283,What type of camera lens did I purchase most recently?,70-200mm zoom lens,You purchased a new 50mm prime lens.,6,wrong,wrong
+45dc21b6,How many of Emma's recipes have I tried out?,two of them,I have tried out two of Emma's recipes.,34,right,right
+45dc21b6,How many of Emma's recipes have I tried out?,two of them,I've tried out two of Emma's recipes.,20,right,right
+4b24c848,How many tops have I bought from H&M so far?,three tops,You have bought three tops from H&M so far.,32,right,right
+4b24c848,How many tops have I bought from H&M so far?,five tops,You've bought three tops from H&M so far.,20,wrong,wrong
+618f13b2,How many times have I worn my new black Converse Chuck Taylor All Star sneakers?,four times,I've worn my new black Converse Chuck Taylor All Star sneakers four times already.,49,right,right
+6a1eabeb,What was my personal best time in the charity 5K run?,27:12,My personal best time in the charity 5K run was 27:12.,9,right,right
+6a1eabeb,What was my personal best time in the charity 5K run?,25:50,My personal best time in the charity 5K run was 27:12.,49,wrong,wrong
+6a27ffc2,How many videos of Corey Schafer's Python programming series have I completed so far?,20 videos,I have completed 20 videos of Corey Schafer's Python programming series so far.,52,right,right
+71315a70,How many hours have I spent on my abstract ocean sculpture?,5-6 hours,You have spent around 5-6 hours on your abstract ocean sculpture so far.,5,right,right
+71315a70,How many hours have I spent on my abstract ocean sculpture?,5-6 hours,You have spent around 5-6 hours on your abstract ocean sculpture.,23,right,right
+71315a70,How many hours have I spent on my abstract ocean sculpture?,10-12 hours,You have spent 10-12 hours on your abstract ocean sculpture so far.,21,right,right
+7401057b,How many free night's stays can I redeem at any Hilton property with my accumulated points?,a single free night,You can redeem one free night's stay at any Hilton property with your accumulated points.,16,right,right
+7401057b,How many free night's stays can I redeem at any Hilton property with my accumulated points?,two free night,I can redeem one free night's stay at any Hilton property with my accumulated points.,19,wrong,wrong
+7401057b,How many free night's stays can I redeem at any Hilton property with my accumulated points?,two free night,"With my accumulated points, I can redeem one free night's stay at any Hilton property.",8,wrong,wrong
+7401057b,How many free night's stays can I redeem at any Hilton property with my accumulated points?,two free night,"With my accumulated points, I can redeem up to two free nights' stays at any Hilton property.",11,right,right
+7a87bd0c,How long have I been sticking to my daily tidying routine?,3 weeks,You have been sticking to your daily tidying routine for 3 weeks.,23,right,right
+7a87bd0c,How long have I been sticking to my daily tidying routine?,4 weeks,You have been sticking to your daily tidying routine for 3 weeks.,36,wrong,wrong
+852ce960,What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?,"$350,000","The amount I was pre-approved for when I got my mortgage from Wells Fargo was $350,000.",7,right,right
+852ce960,What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?,"$350,000","The amount I was pre-approved for when getting my mortgage from Wells Fargo was $350,000.",8,right,right
+852ce960,What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?,"$350,000","The amount you were pre-approved for was $350,000.",10,right,right
+852ce960,What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?,"$400,000","The amount you were pre-approved for was $350,000.",23,wrong,wrong
+945e3d21,How often do I attend yoga classes to help with my anxiety?,twice a week,I attend yoga classes twice a week to help with my anxiety.,29,right,right
+945e3d21,How often do I attend yoga classes to help with my anxiety?,three times a week,I attend yoga classes twice a week to help with my anxiety.,14,wrong,wrong
+945e3d21,How often do I attend yoga classes to help with my anxiety?,three times a week,I do not know.,1,wrong,wrong
+945e3d21,How often do I attend yoga classes to help with my anxiety?,three times a week,You attend yoga classes twice a week to help with your anxiety.,2,wrong,wrong
+945e3d21,How often do I attend yoga classes to help with my anxiety?,three times a week,You should attend yoga classes twice a week to help with your anxiety.,13,wrong,wrong
+9ea5eabc,Where did I go on my most recent family trip?,Hawaii,You went to Hawaii on your most recent family trip.,5,right,right
+9ea5eabc,Where did I go on my most recent family trip?,Paris,You went to Hawaii on your most recent family trip.,41,wrong,wrong
+a1eacc2a,How many short stories have I written since I started writing regularly?,four,I've written four short stories since I started writing regularly.,7,right,right
+a1eacc2a,How many short stories have I written since I started writing regularly?,four,You have written four short stories since you started writing regularly.,5,right,right
+a1eacc2a,How many short stories have I written since I started writing regularly?,seven,You have written 7 short stories since you started writing regularly.,37,right,right
+b6019101,How many MCU films did I watch in the last 3 months?,4 MCU films,You watched 4 MCU films in the last 3 months.,14,right,right
+b6019101,How many MCU films did I watch in the last 3 months?,5 MCU films,You watched 5 MCU films in the last 3 months.,34,right,right
+cc5ded98,How much time do I dedicate to coding exercises each day?,an hour each day,I dedicate about an hour each day to coding exercises.,25,right,right
+cc5ded98,How much time do I dedicate to coding exercises each day?,an hour each day,You dedicate about an hour each day to coding exercises.,24,right,right
+ce6d2d27,What day of the week do I take a cocktail-making class?,Thursday,I take a cocktail-making class on Thursday.,43,right,right
+ce6d2d27,What day of the week do I take a cocktail-making class?,Thursday,You take a cocktail-making class on Thursday.,8,right,right
+cf22b7bf,How much weight have I lost since I started going to the gym consistently?,5 pounds,I do not know.,40,wrong,wrong
+cf22b7bf,How much weight have I lost since I started going to the gym consistently?,5 pounds,I've lost about 5 pounds in the past month.,2,right,right
+cf22b7bf,How much weight have I lost since I started going to the gym consistently?,5 pounds,You've lost about 5 pounds in the past month.,7,right,right
+dad224aa,What time do I wake up on Saturday mornings?,8:30 am,I do not know.,19,wrong,wrong
+dad224aa,What time do I wake up on Saturday mornings?,7:30 am,You wake up at 7:30 am on Saturdays.,30,right,right
+e61a7584,"How long have I had my cat, Luna?",6 months,"You have had your cat, Luna, for about 6 months now.",23,right,right
+e61a7584,"How long have I had my cat, Luna?",6 months,You've had Luna for about 6 months now.,4,right,right
+e61a7584,"How long have I had my cat, Luna?",9 months,"You've had your cat, Luna, for about 6 months now.",19,wrong,wrong
+ed4ddc30,How many dozen eggs do we currently have stocked up in our refrigerator?,30 dozen,We currently have 30 dozen eggs stocked up in our refrigerator.,34,right,right
+ed4ddc30,How many dozen eggs do we currently have stocked up in our refrigerator?,20 dozen,We currently have 30 dozen eggs stocked up in our refrigerator.,20,wrong,wrong
