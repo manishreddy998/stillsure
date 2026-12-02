@@ -73,7 +73,18 @@ def replay(tape: Tape, agent: MemoryAgent | None = None, policy: str = "append")
                     "answer": answer,
                 }
             )
-            row = {"session": s, "fact_id": p.fact.id, "version": version, "fault": p.fault}
+            current = (p.fact.id, version)
+            stored = any(n.source == current and n.carries_value and n.open for n in agent.notes)
+            got = any(n.source == current and n.carries_value for n, _ in hits)
+            row = {
+                "session": s,
+                "fact_id": p.fact.id,
+                "version": version,
+                "fault": p.fault,
+                "stored": stored,
+                "retrieved": got,
+                "stage_if_wrong": "write" if not stored else "retrieval" if not got else "utilization",
+            }
             if agent.reader is None:
                 stage = _true_stage(agent, p.fact.id, version, used, hits)
                 row.update(

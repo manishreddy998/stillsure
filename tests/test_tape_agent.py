@@ -60,3 +60,5 @@ def test_replay_writes_trace_spec_and_truth():
     assert {f["id"] for f in r.spec["facts"]} == {p.fact.id for p in tape.plans}
     for row in r.truth:
         assert row["correct"] == (row["stage"] is None)
+        if not row["correct"]:
+            assert row["stage"] == row["stage_if_wrong"]
