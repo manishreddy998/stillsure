@@ -36,3 +36,8 @@ def test_about_needs_shared_words():
     topic = content_words("What is my current highest score in Ticket to Ride?")
     assert about("my highest score in Ticket to Ride is 132 points", topic)
     assert not about("I scored well on my exam", topic)
+
+
+def test_second_person_answers_match_first_person_values():
+    assert mentions("You currently keep your old sneakers under your bed.", ["under my bed"])
+    assert mentions("You can redeem up to two free nights' stays.", ["two free night"])
