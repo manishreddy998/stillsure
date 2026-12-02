@@ -28,7 +28,12 @@ def _replay_to(out: Path, args) -> tuple[list[dict], dict]:
         revise_share=0.0 if args.controls else 0.75,
         fault_share=0.0 if args.no_faults else 0.5,
     )
-    agent = MemoryAgent(policy=args.policy)
+    reader = None
+    if getattr(args, "reader", "extractive") == "openai":
+        from .llm import OpenAIReader
+
+        reader = OpenAIReader(model=args.model, base_url=args.base_url)
+    agent = MemoryAgent(policy=args.policy, reader=reader)
     r = replay(tape, agent=agent)
     out.mkdir(parents=True, exist_ok=True)
     write_jsonl(out / "trace.jsonl", r.events)
@@ -67,6 +72,9 @@ def main(argv: list[str] | None = None) -> int:
 
     rp = sub.add_parser("replay", help="replay a seeded tape through the test agent and diagnose it")
     _add_replay_args(rp, 60, 1)
+    rp.add_argument("--reader", choices=["extractive", "openai"], default="extractive")
+    rp.add_argument("--model", default="qwen2.5:1.5b")
+    rp.add_argument("--base-url", default="http://localhost:11434/v1")
 
     dg = sub.add_parser("diagnose", help="diagnose your own trace")
     dg.add_argument("trace")
