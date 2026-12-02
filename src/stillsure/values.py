@@ -61,9 +61,17 @@ def tokens(text: str) -> list[str]:
     return out
 
 
+def _stem(word: str) -> str:
+    if len(word) > 4 and word.endswith("ies"):
+        return word[:-3] + "y"
+    if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+        return word[:-1]
+    return word
+
+
 def content_words(text: str) -> set[str]:
-    """Tokens that carry meaning, used to decide if a note is about a fact."""
-    return {t for t in tokens(text) if t not in STOPWORDS and len(t) > 2 and not t.isdigit()}
+    """Tokens that carry meaning, used to decide if a note is about a fact. Plurals are folded."""
+    return {_stem(t) for t in tokens(text) if t not in STOPWORDS and len(t) > 2 and not t.isdigit()}
 
 
 def _contains(hay: list[str], needle: list[str]) -> bool:
@@ -83,7 +91,7 @@ def mentions(text: str, aliases: Iterable[str]) -> bool:
     return any(_contains(hay, tokens(a)) for a in aliases)
 
 
-def about(text: str, topic: set[str], min_shared: int = 2) -> bool:
+def about(text: str, topic: set[str], min_shared: int = 1) -> bool:
     """True if a note shares enough content words with a fact's topic words."""
     need = min(min_shared, len(topic))
     return need > 0 and len(content_words(text) & topic) >= need
