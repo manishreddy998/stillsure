@@ -44,7 +44,7 @@ flowchart LR
 | `values.py` | Normalizes text and values so that `seven`, `7` and `7th` match, and `$400,000` matches `400000`. Finds a value in a sentence on word boundaries. |
 | `facts.py` | Loads the fact set built from LongMemEval and splits it into a development set and a held out set. |
 | `tape.py` | Builds a seeded session tape. Each fact is stated in one session, maybe revised in a later one, and asked about in every session after it was stated. Real filler sentences fill the rest of each session. |
-| `agent.py` | A small memory agent to test against. It has a writer, a BM25 retriever and a reader. The writer has two policies, `append` and `scd`. Faults can be seeded at each stage. |
+| `agent.py` | A small memory agent to test against. It has a writer, a BM25 retriever and a reader. There are three policies. `append` keeps every note, `recent` answers from the newest close match, and `scd` closes an older note when a new one looks like the same fact. Faults can be seeded at each stage. |
 | `harness.py` | Replays a tape through the agent and records what happened. It writes the trace and the spec that StillSure reads, and a separate truth file with note provenance. |
 | `trace.py` | The trace format and a small `Recorder` so you can record your own agent in the same format. |
 | `ledger.py` | The bi temporal belief ledger. Valid time comes from the spec. Recorded time comes from the memory events in the trace. |
