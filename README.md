@@ -55,7 +55,12 @@ Revised facts that died, 15 of 21
 ```
 
 The full output is in [docs/demo-output.txt](docs/demo-output.txt). It also writes `out/report.html`, a single file
-with the filmstrip, and `out/report.json`. The analysis of 1,363 answers took 0.32 s on an 8 core Linux box.
+with the filmstrip, and `out/report.json`. The analysis of 1,363 answers took 0.30 s on an 8 core Linux box.
+
+![The offline demo report with one fact selected](docs/images/filmstrip-offline.png)
+
+Click any fact or cell to see its version history, the answer at that session and the notes the agent retrieved.
+`Play sessions` replays the filmstrip one session at a time.
 
 ## The three stages
 
