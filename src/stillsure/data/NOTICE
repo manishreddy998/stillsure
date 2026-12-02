@@ -1,0 +1,12 @@
+facts.json and filler.json contain user sentences taken unchanged from LongMemEval.
+
+LongMemEval, cleaned version
+https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned
+https://github.com/xiaowu0162/LongMemEval
+Di Wu, Hongwei Wang, Wenhao Yu, Yuwei Zhang, Kai-Wei Chang, Dong Yu.
+LongMemEval, Benchmarking Chat Assistants on Long-Term Interactive Memory. ICLR 2025.
+
+Released under the MIT License.
+
+The old and new value of each fact, the split into dev and heldout, and the choice of sentences were added for
+StillSure. See scripts/build_data.py and scripts/labels.json.
