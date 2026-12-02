@@ -79,6 +79,10 @@ def score_policy(cfg: dict, policy: str, reader_factory=None) -> dict:
                 kind = _kind(t, plan)
                 by_session[(kind, t["session"])]["n"] += 1
                 by_session[(kind, t["session"])]["ok"] += v.correct
+                by_session[("all", t["session"])]["n"] += 1
+                by_session[("all", t["session"])]["ok"] += v.correct
+                by_session[("sounded sure", t["session"])]["n"] += 1
+                by_session[("sounded sure", t["session"])]["ok"] += v.sure
                 continue
             truth_ok = t["correct"]
             c["truth_wrong"] += not truth_ok
@@ -95,6 +99,10 @@ def score_policy(cfg: dict, policy: str, reader_factory=None) -> dict:
             kind = _kind(t, plan)
             by_session[(kind, t["session"])]["n"] += 1
             by_session[(kind, t["session"])]["ok"] += truth_ok
+            by_session[("all", t["session"])]["n"] += 1
+            by_session[("all", t["session"])]["ok"] += truth_ok
+            by_session[("sounded sure", t["session"])]["n"] += 1
+            by_session[("sounded sure", t["session"])]["ok"] += v.sure
         if not model_run:
             truth_by_fact = defaultdict(list)
             for t in r.truth:
