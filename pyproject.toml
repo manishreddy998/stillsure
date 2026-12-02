@@ -50,3 +50,4 @@ ignore = ["B905"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**" = ["E501"]
+"src/stillsure/report.py" = ["E501"]
